@@ -22,6 +22,9 @@ export const practice = {
   phone: "425-899-3234",
   phoneHref: "tel:+14258993234",
   bookingUrl: "https://l.klara.com/RMc47XV4DhKeJncQ",
+  // Opens the Google review box directly for our Business Profile.
+  reviewUrl:
+    "https://search.google.com/local/writereview?placeid=ChIJaXu454UNkFQRIbDoOdUVV3c",
   address: {
     line1: "12911 120th Ave. NE, Suite C-50",
     line2: "Kirkland, WA 98034",

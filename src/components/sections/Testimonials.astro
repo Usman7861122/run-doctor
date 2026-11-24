@@ -27,7 +27,18 @@ import { practice, testimonials } from "@/data/site";
     <div class="mt-10">
       <Testimonials client:visible items={testimonials} />
     </div>
-    <p class="mt-14 text-center text-sm text-white/60">
+    <div class="mt-12 text-center">
+<a
+  href={practice.reviewUrl}
+  target="_blank"
+  rel="noopener"
+  class="inline-flex items-center justify-center gap-2 rounded-full bg-ember-500 px-7 py-3.5 font-semibold text-white transition hover:bg-ember-400"
+>
+  <Icon name="star" class="size-5" />
+  Leave a Google Review
+</a>
+    </div>
+    <p class="mt-8 text-center text-sm text-white/60">
       Rated{" "}
       <span class="font-semibold text-white">
         {practice.rating.score} out of 5

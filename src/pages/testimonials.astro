@@ -55,8 +55,17 @@ const jsonLd = [
 
     <section class="section bg-ember-50">
       <div class="container-x text-center">
-        <h2 class="h-section mx-auto max-w-2xl">Want to learn about our care?</h2>
+        <h2 class="h-section mx-auto max-w-2xl">Treated by us? Share your story</h2>
         <div class="mt-8 flex flex-wrap justify-center gap-3">
+          <a
+            href={practice.reviewUrl}
+            target="_blank"
+            rel="noopener"
+            class="btn-primary"
+          >
+            <Icon name="star" class="size-5" />
+            Leave a Google Review
+          </a>
           <a href="/provider" class="btn-outline">Meet the doctors</a>
           <a href="/services" class="btn-outline">See our services</a>
         </div>

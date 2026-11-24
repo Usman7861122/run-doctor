@@ -206,6 +206,18 @@ const ext = (external?: boolean) =>
         <Icon name="phone" class="size-4 text-ember-400" />
         {practice.phone}
       </a>
+      <a
+        href={practice.reviewUrl}
+        target="_blank"
+        rel="noopener"
+        title="Leave a Google Review"
+        aria-label="Leave a Google Review"
+        class="hidden items-center gap-2 rounded-full border border-white/40 px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-white/10 group-data-[solid=true]/header:border-navy-900/20 group-data-[solid=true]/header:text-navy-900 group-data-[solid=true]/header:hover:bg-navy-900/5 xl:inline-flex"
+      >
+        <Icon name="star" class="size-4 text-ember-400" />
+        <span class="hidden 2xl:inline">Review Us</span>
+        <span class="2xl:hidden">Review</span>
+      </a>
       <a href="https://l.klara.com/RMc47XV4DhKeJncQ" target="_blank" rel="noopener" class="btn-primary hidden sm:inline-flex">
         Book Now
       </a>
